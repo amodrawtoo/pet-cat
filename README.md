@@ -1,4 +1,4 @@
-# Desktop Pet Cat 🐱
+# Desktop Pet Cat 🐈
 
 A lightweight, interactive desktop pet cat for **macOS** built with Python and PyQt6. It walks along the top of your macOS Dock, steps down to the bottom of the screen, chases your cursor, pounces, stretches, waves, and takes naps.
 
