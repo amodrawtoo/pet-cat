@@ -1,0 +1,5 @@
+.venv/
+pet.log
+pet_settings.json
+Icon
+.DS_Store
