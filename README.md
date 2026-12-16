@@ -17,7 +17,7 @@ A lightweight, interactive desktop pet cat for **macOS** built with Python and P
 
 1. **Download this repository:**
    - Click the green **`<> Code`** button above and select **Download ZIP**, then unzip the folder.
-   - *(Or clone via Terminal: `git clone https://github.com`)*
+   - *(Or clone via Terminal: `git clone https://github.com/amodrawtoo/pet-cat.git`)*
 
 2. **Open Terminal inside the folder and install dependencies:**
    ```bash
