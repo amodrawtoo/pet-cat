@@ -23,3 +23,17 @@ A lightweight, interactive desktop pet cat for **macOS** built with Python and P
    ```bash
    cd pet-cat
    pip3 install PyQt6 pyobjc-framework-Cocoa
+## How to Quit & Uninstall
+
+### Quit the App
+- **Menu Bar:** Click the cat icon in the top macOS menu bar and select **Quit Pet**.
+- **Right-Click:** Hold **`Option` (Alt)**, right-click on the cat, and select **Quit Pet**.
+- **Terminal:** Press **`Control + C`** in the terminal window running the script.
+
+### Uninstall Completely
+1. Quit the app using any method above.
+2. Delete the `pet-cat` folder (all logs and settings are stored inside this folder).
+3. *(Optional)* Remove the installed packages if you no longer need them:
+   ```bash
+   pip3 uninstall PyQt6 pyobjc-framework-Cocoa
+
